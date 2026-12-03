@@ -81,7 +81,7 @@
     "standard-markdown": "latest",
     "standard-version": "latest",
     "ts-standard": "latest",
-    "typescript": "latest"
+    "typescript": "^5"
   },
   "engines": {
     "node": ">= 8"
